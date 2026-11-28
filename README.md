@@ -4,6 +4,8 @@
 
 > SwiftUI 构建，零第三方依赖，支持 iOS 17+。共 **3,303 词**：VOA 核心词汇 1,533 + AWL 学术词汇 570 + 托福雅思进阶 1,200。
 
+[Lexa 官网](https://obelisk.club/lexa)
+
 作者的其他原生 Swift 作品和开发工具：[obelisk.club/swift](https://obelisk.club/swift)
 
 | 首页 | 学习卡片 | 翻面释义 |
